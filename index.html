@@ -25,6 +25,7 @@
     "url": "https://danielstanislowsky.com/",
     "image": "https://universidadeuropea.com/resources/media/images/Foto_perfil_100kb.2e16d0ba.fill-500x500.webp",
     "jobTitle": "Partner & Chief Technology Architect",
+    "description": "Ingeniero informático especializado en ciberseguridad, sistemas, redes, monitorización y respuesta ante incidentes. Partner y CTA en SolveIT, responsable de Ciclos Formativos de Informática y Finanzas en Enseñanzas Profesionales Sorolla, profesor en la Universidad Europea, Wazuh Gold Ambassador y fundador de Clockwork Computer.",
     "worksFor": [
       { "@type": "Organization", "name": "SolveIT", "url": "https://www.solveit.es/" },
       { "@type": "EducationalOrganization", "name": "Enseñanzas Profesionales Sorolla (Grupo Sorolla Educación)", "url": "https://www.profesionalsorolla.es/" },
@@ -221,6 +222,18 @@
       background: #fff; border-bottom: 1px solid var(--border);
     }
     .cert-body { padding: 16px; }
+
+    /* ---------- Sobre mí ---------- */
+    .card.about { padding: 24px 26px; min-height: 0; }
+    .card.about p { font-size: 0.96rem; line-height: 1.65; }
+    .card.about .about-lead {
+      font-size: 1.08rem; color: #e8e8e8; padding-bottom: 18px; margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card.about strong { color: var(--text); }
+    .about-cols { column-count: 2; column-gap: 32px; }
+    .card.about .about-cols p { margin: 0 0 14px; break-inside: avoid; }
+    @media (max-width: 920px) { .about-cols { column-count: 1; } }
     .cert-body h3 { margin: 0; font-size: 1.05rem; }
 
     /* ---------- Premio EDUCA ABANCA ---------- */
@@ -253,6 +266,7 @@
       animation: gold-flow 5s linear infinite;
     }
     .gold .icon { box-shadow: 0 0 0 2px #e6b422, 0 0 14px rgba(255, 215, 0, 0.45); }
+    p .gold-text { white-space: nowrap; -webkit-hyphens: none; hyphens: none; }
     .gold-pill {
       display: inline-block; margin-left: 6px; padding: 3px 8px; border-radius: 999px;
       font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; vertical-align: middle;
@@ -340,7 +354,7 @@
             <p>
               Ingeniero informático especializado en ciberseguridad, sistemas, redes, monitorización y respuesta ante incidentes.
               Partner y CTA en SolveIT, responsable de Ciclos Formativos de Informática y Finanzas en Enseñanzas Profesionales Sorolla,
-              profesor en la Universidad Europea y fundador de Clockwork Computer.
+              profesor en la Universidad Europea, <span class="gold-text">Wazuh Gold Ambassador</span> y fundador de Clockwork Computer.
             </p>
           </div>
         </div>
@@ -401,6 +415,58 @@
       <p>¿Quieres contactar conmigo?</p>
       <a href="mailto:daniel@clockworkcomputer.com">daniel@clockworkcomputer.com</a>
     </div>
+
+    <!-- ================= SOBRE MÍ ================= -->
+    <section class="section" id="sobre-mi">
+      <div class="section-header">
+        <h2 class="section-title">Sobre mí</h2>
+      </div>
+
+      <div class="card about">
+        <p class="about-lead">
+          Soy profesional de la ciberseguridad, docente y divulgador técnico. Me especializo en administración de sistemas, redes,
+          monitorización, ciberdefensa, respuesta ante incidentes y automatización de operaciones de seguridad, y desarrollo mi
+          actividad en tres entornos que se alimentan entre sí: la empresa, la educación y la divulgación tecnológica.
+        </p>
+
+        <div class="about-cols">
+          <p>
+            Como <strong>Partner y Chief Technology Architect en SolveIT</strong>, participo en la dirección técnica de los proyectos,
+            defino arquitecturas, diseño soluciones y acompaño a las empresas en sus decisiones sobre sistemas, infraestructura,
+            ciberseguridad y transformación digital. Mi papel es conectar las necesidades del negocio con soluciones tecnológicas
+            aplicables y sostenibles.
+          </p>
+          <p>
+            En <strong>Enseñanzas Profesionales Sorolla</strong> soy responsable de los Ciclos Formativos de Informática y Finanzas:
+            coordino las titulaciones e imparto clase en ciclos de grado superior, con laboratorios, ejercicios guiados y escenarios
+            profesionales que conectan lo académico con lo que pide el sector. También imparto formación especializada en
+            ciberseguridad, ciberdefensa, hacking ético, pentesting y auditoría.
+          </p>
+          <p>
+            En la <strong>Universidad Europea</strong> participo en posgrados de ciberseguridad e inteligencia artificial aplicada a la
+            defensa, con sesiones sobre el uso malicioso de la IA, el ransomware, el análisis de amenazas, la detección de
+            comportamientos sospechosos y la respuesta automatizada.
+          </p>
+          <p>
+            Mi trayectoria está muy ligada al software libre aplicado a la seguridad. Como <span class="gold-text">Wazuh Gold Ambassador</span>,
+            contribuyo a difundir, enseñar y aplicar Wazuh en entornos educativos y profesionales, y trabajo a diario con plataformas
+            SIEM: agentes, fuentes de logs, reglas de correlación, paneles, automatizaciones y casos de uso de detección y respuesta
+            sobre endpoints, servidores, cloud, Docker, firewalls y redes corporativas.
+          </p>
+          <p>
+            Con <strong>Clockwork Computer</strong>, el proyecto que fundé, hago consultoría, formación y divulgación. En YouTube, en el
+            blog y en redes sociales comparto laboratorios construidos desde cero sobre Windows y Linux, redes, SIEM, firewalls, cloud,
+            Docker, automatización, pentesting y CTF, pensados para estudiantes, profesionales y equipos técnicos.
+          </p>
+          <p>
+            Mi forma de trabajar es siempre la misma: explicar los conceptos complejos con claridad, construir los escenarios desde
+            cero y enseñar cómo funcionan de verdad las herramientas. Mi objetivo es acercar la ciberseguridad a escenarios reales y
+            formar profesionales capaces de administrar sistemas, analizar amenazas, desplegar soluciones de seguridad y responder
+            ante incidentes.
+          </p>
+        </div>
+      </div>
+    </section>
 
     <!-- ================= RECONOCIMIENTOS ================= -->
     <section class="section" id="reconocimientos">
