@@ -6,7 +6,8 @@
   <title>Daniel Stanislowsky | Ciberseguridad, docencia y divulgación</title>
   <meta name="description" content="Daniel Stanislowsky: Partner y CTA en SolveIT, responsable de Ciclos Formativos de Informática y Finanzas en Enseñanzas Profesionales Sorolla, profesor en la Universidad Europea, Wazuh Gold Ambassador y fundador de Clockwork Computer." />
   <link rel="canonical" href="https://danielstanislowsky.com/" />
-  <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/a/AVvXsEjuquj9lFaN9zfg8H5FofNIUKAHWWRiOUbDhHragpU14TfF6RYKxb5w62mfAClxDkDrzCMAilRatibcoWFbuqMnXMBh30p_sfbxp4D2gUny70NbjyHLrs42VXeBB4Qtc8NovIS_DqIU5iq3dMMx1TuNZkW70MeW8Ryemwk_tDv6iKZi9ngKfaskUG1yCWo=s1600" />
+  <!-- Favicon: foto de perfil (la misma que la cabecera) -->
+  <link rel="icon" type="image/webp" href="https://universidadeuropea.com/resources/media/images/Foto_perfil_100kb.2e16d0ba.fill-500x500.webp" />
 
   <!-- Vista previa al compartir el enlace (LinkedIn, X, WhatsApp...) -->
   <meta property="og:type" content="profile" />
@@ -231,6 +232,11 @@
       border-bottom: 1px solid var(--border);
     }
     .card.about strong { color: var(--text); }
+    /* Colores corporativos, aclarados para que se lean bien sobre fondo negro (contraste AA) */
+    .card.about strong.c-solveit { color: #ffd43b; }  /* SolveIT: amarillo */
+    .card.about strong.c-sorolla { color: #b48cff; }  /* Sorolla: morado */
+    .card.about strong.c-ue      { color: #ff5c62; }  /* Universidad Europea: rojo */
+    .card.about strong.c-cwc     { color: #ff8c33; }  /* Clockwork Computer: naranja */
     .about-cols { column-count: 2; column-gap: 32px; }
     .card.about .about-cols p { margin: 0 0 14px; break-inside: avoid; }
     @media (max-width: 920px) { .about-cols { column-count: 1; } }
@@ -266,7 +272,7 @@
       animation: gold-flow 5s linear infinite;
     }
     .gold .icon { box-shadow: 0 0 0 2px #e6b422, 0 0 14px rgba(255, 215, 0, 0.45); }
-    p .gold-text { white-space: nowrap; -webkit-hyphens: none; hyphens: none; }
+    p .gold-text { -webkit-hyphens: none; hyphens: none; }
     .gold-pill {
       display: inline-block; margin-left: 6px; padding: 3px 8px; border-radius: 999px;
       font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; vertical-align: middle;
@@ -431,30 +437,30 @@
 
         <div class="about-cols">
           <p>
-            Como <strong>Partner y Chief Technology Architect en SolveIT</strong>, participo en la dirección técnica de los proyectos,
+            Como <strong class="c-solveit">Partner y Chief Technology Architect en SolveIT</strong>, participo en la dirección técnica de los proyectos,
             defino arquitecturas, diseño soluciones y acompaño a las empresas en sus decisiones sobre sistemas, infraestructura,
             ciberseguridad y transformación digital. Mi papel es conectar las necesidades del negocio con soluciones tecnológicas
             aplicables y sostenibles.
           </p>
           <p>
-            En <strong>Enseñanzas Profesionales Sorolla</strong> soy responsable de los Ciclos Formativos de Informática y Finanzas:
+            En <strong class="c-sorolla">Enseñanzas Profesionales Sorolla</strong> soy responsable de los Ciclos Formativos de Informática y Finanzas:
             coordino las titulaciones e imparto clase en ciclos de grado superior, con laboratorios, ejercicios guiados y escenarios
             profesionales que conectan lo académico con lo que pide el sector. También imparto formación especializada en
             ciberseguridad, ciberdefensa, hacking ético, pentesting y auditoría.
           </p>
           <p>
-            En la <strong>Universidad Europea</strong> participo en posgrados de ciberseguridad e inteligencia artificial aplicada a la
+            En la <strong class="c-ue">Universidad Europea</strong> participo en posgrados de ciberseguridad e inteligencia artificial aplicada a la
             defensa, con sesiones sobre el uso malicioso de la IA, el ransomware, el análisis de amenazas, la detección de
             comportamientos sospechosos y la respuesta automatizada.
           </p>
           <p>
-            Mi trayectoria está muy ligada al software libre aplicado a la seguridad. Como <span class="gold-text">Wazuh Gold Ambassador</span>,
+            Mi trayectoria está muy ligada al software libre aplicado a la seguridad. Como <strong><span class="gold-text">Wazuh Gold Ambassador</span></strong>,
             contribuyo a difundir, enseñar y aplicar Wazuh en entornos educativos y profesionales, y trabajo a diario con plataformas
             SIEM: agentes, fuentes de logs, reglas de correlación, paneles, automatizaciones y casos de uso de detección y respuesta
             sobre endpoints, servidores, cloud, Docker, firewalls y redes corporativas.
           </p>
           <p>
-            Con <strong>Clockwork Computer</strong>, el proyecto que fundé, hago consultoría, formación y divulgación. En YouTube, en el
+            Con <strong class="c-cwc">Clockwork Computer</strong>, el proyecto que fundé, hago consultoría, formación y divulgación. En YouTube, en el
             blog y en redes sociales comparto laboratorios construidos desde cero sobre Windows y Linux, redes, SIEM, firewalls, cloud,
             Docker, automatización, pentesting y CTF, pensados para estudiantes, profesionales y equipos técnicos.
           </p>
